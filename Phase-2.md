@@ -1,2 +1,2 @@
-Phase 2 of this project will explore the realm of using trade strategies to exercise trade orders.
-If these trading conditions are met, buy/sell.
+During this phase of the solution we will explore the realm of using trade strategies to exercise trade orders.
+This is a improvement over the Binance Software Suite in that trade strategies can configured to automatically execute trade orders when the criteria of a trade strategy is met.
