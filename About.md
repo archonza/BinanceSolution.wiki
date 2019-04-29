@@ -1,1 +1,1 @@
-This software solution interfaces with the Binance Public API to provides users with a robust set of trading features for optimizing their trading experience, over and beyond that which the current Binance Software Suite provides.
+This software solution interfaces with the Binance Public API to provides users with a robust set of trading features, for optimizing their trading experience, over and beyond that which the current Binance Software Suite provides.
