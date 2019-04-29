@@ -1,6 +1,6 @@
 Welcome to the BinanceSolution wiki!
 
-- Project Goals
+- [Roadmap](Roadmap)
 - [About](About)
 
 Phase 1 of this project will focus on addressing specific limitations experienced while using the general Binance Software Suit.
