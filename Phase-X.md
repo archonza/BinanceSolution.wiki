@@ -1,0 +1,3 @@
+The "X" in phase X of the project can be any number after phase 2. There might be phases in between this phase and phase 2 which we have not yet discovered. Phase X can be seen as the final phase in the development but it is also possible for more phases to follow after it, also not yet discovered.
+
+During this phase of the solution road map we will employ some AI related features. It will have a BOT function that suggests trades to the user or exercises the trades itself based on DEEP learning algorithm findings.
