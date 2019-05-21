@@ -1,2 +1,2 @@
 * [Scope](Phase1Scope)
-* Other considerations
+* [Other considerations](Phase1OtherConsiderations)
