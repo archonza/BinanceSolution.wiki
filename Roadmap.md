@@ -1,3 +1,3 @@
-- [Phase 1](Phase1)
-- [Phase 2](Phase2)
-- [Phase X](PhaseX)
+- [Phase 1](Phase-1)
+- [Phase 2](Phase-2)
+- [Phase X](Phase-X)
