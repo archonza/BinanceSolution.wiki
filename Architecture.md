@@ -1,3 +1,3 @@
-* Configuration Management
-* System
-* Software
+* [Configuration Management](ConfigurationManagementArchitecture)
+* [System](SystemArchitecture)
+* [Software](SoftwareArchitecture)
