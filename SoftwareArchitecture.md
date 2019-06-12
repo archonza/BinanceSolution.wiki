@@ -1,1 +1,1 @@
-![MVC Architecture](https://github.com/archonza/BinanceSolution/blob/master/MVC%20Archi.JPG)
+![MVC Architecture](https://github.com/archonza/BinanceSolution/blob/master/Wiki/Architecture/Architecture-ASP_MVC.png)
