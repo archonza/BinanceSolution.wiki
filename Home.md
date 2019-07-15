@@ -1,6 +1,6 @@
 Welcome to the BinanceSolution wiki!
 
 - [Roadmap](Roadmap)
-- [Architecture](Architecture)
 - [Specification](Specification)
+- [Configuration Management](ConfigurationManagement)
 - [About](About)
