@@ -2,5 +2,5 @@ Welcome to the BinanceSolution wiki!
 
 - [Roadmap](Roadmap)
 - [Architecture](Architecture)
-- [Requirements Management](RequirementsManagement)
+- [Specification](Specification)
 - [About](About)
