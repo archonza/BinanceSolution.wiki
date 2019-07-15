@@ -31,6 +31,12 @@
 #### Computer Communications Requirements
 ### Software Quality Factors
 ### Design and Implementation Constraints
+### Personnel-related Requirements
+### Training-related Requirements
+### Logistics-related Requirements
+### Other Requirements
+### Packaging Requirements
+### Precedence and Criticality of Requirements
 ## Qualification Provisions
 ## Notes
 ## Appendix X
