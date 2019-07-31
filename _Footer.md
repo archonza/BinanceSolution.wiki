@@ -1,1 +1,1 @@
-See defined [Abbreviations](Abbreviations).
+View [Abbreviations](Abbreviations)
