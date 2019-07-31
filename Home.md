@@ -2,5 +2,5 @@ Welcome to the BinanceSolution wiki!
 
 - [Roadmap](Roadmap)
 - [Plans](Plans)
-- [Specification](Specification)
+- [Specifications](Specifications)
 - [About](About)
