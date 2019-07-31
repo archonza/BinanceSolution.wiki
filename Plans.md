@@ -1,1 +1,1 @@
-* [Configuration Management](ConfigurationManagement)
+* [CMP](CMP)
