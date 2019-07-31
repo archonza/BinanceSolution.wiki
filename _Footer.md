@@ -1,4 +1,4 @@
-### Abbreviations
+### List of Abbreviations
 * API - Application Programming Interface
 * CMP - Configuration Management Plan
 * SDD - Software Design Description
