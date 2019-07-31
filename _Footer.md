@@ -1,1 +1,1 @@
-View [Abbreviations](Abbreviations)
+-- [Abbreviations](Abbreviations) --
