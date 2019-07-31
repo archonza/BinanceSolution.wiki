@@ -1,1 +1,1 @@
-BinanceSolution is a web application that interfaces with the Binance Public Rest API to provides users with a robust set of trading features for optimizing their trading experience, over and beyond that which the current Binance Software Suite provides.
+BinanceSolution is a web application that interfaces with the Binance Public Rest API to provide users with a robust set of trading features for optimizing their trading experience, over and beyond that which the current Binance Software Suite provides.
