@@ -1,1 +1,1 @@
-Please visit our [Abbreviations](Abbreviations) page for abbreviation definitions.
+See defined [Abbreviations](Abbreviations).
