@@ -10,7 +10,10 @@ The aim for this phase of the product life cycle is to:
 * Create initial test framework.
 
 During this phase of the product life cycle we'll conclude the following:
+  * What will the initial system requirements be.
+  * What will the initial software requirements be.
   * What will the software architecture look like.
+  * What will the initial software design requirements be.
   * What coding standard will we maintain.
   * What development tools will we use.
   * What continues integration tools will we use.
