@@ -1,6 +1,8 @@
-Phase 1 will be a trial coding phase.
+Phase 1 will be the product initiation phase.
 The aim for this phase of the product life cycle is to:
+* Get quality processes in place.
 * Get management processes in place.
+* Get legal processes in place.
 * Create an environment that encourages contribution.
 * Create initial incomplete product.
 * Explore, test, and enhance architecture/design.
