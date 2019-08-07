@@ -1,4 +1,4 @@
-Phase 1 will be a trial coding phase.
+Phase 2 will be a trial coding phase.
 We'll conclude the following:
 - What will the software architecture look like.
 - What coding standard will we maintain.
