@@ -1,10 +1,14 @@
 # Software System Specification
 ## 1. Scope
-This Software System Specification captures the system requirements for the BinanceSolution product. The system could be split into the component defined in 1.1, 1.2, 1.3, and 1.4.
+This SSS captures the system requirements for the BinanceSolution product. The can logically split the system up into components.
 ### 1.1. User Interface Component
+This component defines the system requirements relating to the system's user interface. 
 ### 1.2. Server Component
+This component defines the system requirements relating to the server component.
 ### 1.3. Database Component
-### 1.4. Binance Exchange
+This component defines the system requirements relating to the database component.
+### 1.4. Binance Exchange Component
+This component defines the system requirements relating to the Binance exchange component.
 ## Referenced Documents
 ### Specification Documents
 ### Standard Documents
