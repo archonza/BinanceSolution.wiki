@@ -2,13 +2,20 @@
 ## 1. Scope
 This SSS captures the system requirements for the BinanceSolution product. The can logically split the system up into components.
 ### 1.1. User Interface Component
-This component defines the system requirements relating to the system's user interface. 
+The User Interface Component defines the following:
+  * Who will use the system
+  * What capabilities will the system provide
+  * How will users interact with the system
+  * How will the system interact with its users
 ### 1.2. Server Component
-This component defines the system requirements relating to the server component.
+The Server Component defines the following:
+  * 
 ### 1.3. Database Component
-This component defines the system requirements relating to the database component.
+The Database Component defines the following:
+  *
 ### 1.4. Binance Exchange Component
-This component defines the system requirements relating to the Binance exchange component.
+The Binance Exchange Component defines the following:
+  *
 ## Referenced Documents
 ### Specification Documents
 ### Standard Documents
