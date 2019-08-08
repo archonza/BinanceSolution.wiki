@@ -9,13 +9,17 @@ The User Interface Component defines the following:
   * How will the system interact with its users
 ### 1.2. Server Component
 The Server Component defines the following:
-  * 
+  * Interaction between User Interface Component and Server Component
+  * Interaction between Server Component and Binance Exachange Component
+  * Interaction between Server and Database Component
 ### 1.3. Database Component
 The Database Component defines the following:
-  *
+  * Interaction between Server Component and Database Component 
+  * Database storage needs
+  * Database entity relationships
 ### 1.4. Binance Exchange Component
 The Binance Exchange Component defines the following:
-  *
+  * 
 ## Referenced Documents
 ### Specification Documents
 ### Standard Documents
