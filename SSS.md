@@ -19,7 +19,8 @@ The Database Component defines the following:
   * Database entity relationships
 ### 1.4. Binance Exchange Component
 The Binance Exchange Component defines the following:
-  * 
+  * Interaction between Server Component and Binance Exchange Component
+  * Binance Exchange Component features that will be used
 ## Referenced Documents
 ### Specification Documents
 ### Standard Documents
