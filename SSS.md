@@ -1,8 +1,10 @@
 # Software System Specification
 ## Scope
-### Scope Sub Section 1
-### Scope Sub Section 2
-### Scope Sub Section 3
+This Software System Specification captures the system requirements for the BinanceSolution product. 
+### User Interface
+### Server Component
+### Database Component
+### Binance Exchange
 ## Referenced Documents
 ### Specification Documents
 ### Standard Documents
