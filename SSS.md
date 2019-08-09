@@ -27,7 +27,7 @@ The Binance Exchange Component defines the following:
 ### Other Documents
 ## Requirements
 ### System Definition
-The system will comprise of a web application that should have a home page where people are directed to when first accessing the website. All people, when accessing the website should be  automatically logged into the system using a demo username assigned to them. This demo user name should allow them access to explore and simulate some of the features that the system has to give them a feeling of the benifts they will have after registering. 
+This system comprises of various components which works together to provide registered users with a broad range of trade tools with the goal of enhancing user trade experience and capabilities.
 #### System Block Diagram
 #### Interface Definition
 ##### External Interfaces
