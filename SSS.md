@@ -1,6 +1,6 @@
 # Software System Specification
 ## 1. Scope
-This SSS captures the system requirements for the BinanceSolution product. The can logically split the system up into components.
+This SSS captures the system requirements for the BinanceSolution product. The system is split up into several components.
 ### 1.1. User Interface Component
 The User Interface Component defines the following:
   * Who will use the system
