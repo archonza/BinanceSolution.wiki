@@ -1,4 +1,4 @@
-### Abbreviations definitions
+### Abbreviation Definitions
 * API - Application Programming Interface
 * CMP - Configuration Management Plan
 * IRS - Interface Requirements Specification
