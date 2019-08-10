@@ -1,6 +1,6 @@
 # Software System Specification
 ## 1. Scope
-This SSS captures the system requirements for the BinanceSolution product. The system is split up into several components.
+This SSS captures the system requirements for the BinanceSolution product.
 ## 2. Referenced Documents
 ### 2.1. Specification Documents
 ### 2.2. Standard Documents
