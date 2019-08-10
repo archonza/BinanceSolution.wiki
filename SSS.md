@@ -27,8 +27,9 @@ The Binance Exchange Component defines the following:
 ### Other Documents
 ## Requirements
 ### System Definition
-This system comprises of various components which works together to provide registered users with a broad range of trade tools with the goal of enhancing user trade experience and capabilities.
+This system comprises of various components which works together to provide registered users with a broad range of trade tools with the goal of enhancing user trade experience and capabilities. Users will be able to register and log into the system via a web interface. User registration data will be send to the server, processed, and saved to a database. Necessary security measures should be in place to ensure user data safety. Once logged in, users should be able to explore the web interface and access a set of trade tools via a tools page. User tool input should be send to the server and processed. The server should interact with the Binance exchange (or any other exchange) and system database based on user input. The server should send required data back to web interface for viewing. User should be able to log out if desired.
 #### System Block Diagram
+
 #### Interface Definition
 ##### External Interfaces
 ###### External Interface 1
