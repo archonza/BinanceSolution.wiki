@@ -19,15 +19,15 @@ This system comprises of various components which works together to provide regi
 ###### 3.1.2.2.3. Database Interface
 ### 3.2. Major Components
 #### Other
-### System Characteristics
-### Design and Construction
-### Documentation
-### Logistics
-#### Maintenance
-#### Supply
-### Personnel and Training
-#### Personnel
-#### Training
-## Qualification Assurance Provisions
-## Preparation for Delivery
-## Notes
+### 3.3. System Characteristics
+### 3.4. Design and Construction
+### 3.5. Documentation
+### 3.6. Logistics
+#### 3.6.1. Maintenance
+#### 3.6.2. Supply
+### 3.7. Personnel and Training
+#### 3.7.1. Personnel
+#### 3.7.2. Training
+## 4. Qualification Assurance Provisions
+## 5. Preparation for Delivery
+## 6. Notes
