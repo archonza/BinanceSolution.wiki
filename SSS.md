@@ -12,7 +12,7 @@ This system comprises of various components which works together to provide regi
 ![System Block Diagram](https://github.com/archonza/BinanceSolution/blob/master/Wiki/Specification/SSS/SystemBlockDiagram.png)
 #### 3.1.2. Interface Definition
 ##### 3.1.2.1. External Interfaces
-###### 3.1.2.1.1 Binance Exchange
+###### 3.1.2.1.1. Binance Exchange
 ##### 3.1.2.2. Internal Interfaces
 ###### 3.1.2.2.1. User Interface
 ###### 3.1.2.2.2. Server Interface
