@@ -12,8 +12,13 @@ This system comprises of various components which works together to provide regi
 ![System Block Diagram](https://github.com/archonza/BinanceSolution/blob/master/Wiki/Specification/SSS/SystemBlockDiagram.png)
 #### 3.1.2. Interface Definition
 ##### 3.1.2.1. External Interfaces
-###### 3.1.2.1.1. Binance Exchange
+###### 3.1.2.1.1. Binance Exchange Interface
 The server will interact with the Binance Exchange using the Binance Exchange Interface.
+The Binance Exchange Interface could be split up into two sub-interfaces.
+####### 3.1.2.1.1.1. Binance Exchange Request Interface
+The Binance Exchange Request Interface should be responsible for requesting various data sets from the Binance Exchange via its Public REST API.
+####### 3.1.2.1.1.2. Binance Exchange Command Interface
+The Binance Exchange Command Interface should be responsible for sending command messages to the Binance Exchange via its Public REST API.
 ##### 3.1.2.2. Internal Interfaces
 ###### 3.1.2.2.1. User Interface
 Users will interact with the system via a user interface. The user interface will be a web application.
