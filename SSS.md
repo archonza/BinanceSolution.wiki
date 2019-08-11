@@ -13,6 +13,7 @@ This system comprises of various components which works together to provide regi
 #### 3.1.2. Interface Definition
 ##### 3.1.2.1. External Interfaces
 ###### 3.1.2.1.1. Binance Exchange
+The server will interact with the Binance Exchange using the Binance Exchange Interface.
 ##### 3.1.2.2. Internal Interfaces
 ###### 3.1.2.2.1. User Interface
 Users will interact with the system via a user interface. The user interface will be a web application.
