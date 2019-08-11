@@ -15,10 +15,13 @@ This system comprises of various components which works together to provide regi
 ###### 3.1.2.1.1. Binance Exchange
 ##### 3.1.2.2. Internal Interfaces
 ###### 3.1.2.2.1. User Interface
+Users will interact with the system via a user interface. The user interface will be a web application.
 ###### 3.1.2.2.2. Server Interface
+The web application will interact with the web server using via the server interface.
 ###### 3.1.2.2.3. Database Interface
+The web server will interact with the database using the database interface.
 ### 3.2. Major Components
-#### Other
+#### 
 ### 3.3. System Characteristics
 ### 3.4. Design and Construction
 ### 3.5. Documentation
