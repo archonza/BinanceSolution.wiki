@@ -6,7 +6,7 @@ This SSS captures the system requirements for the BinanceSolution product.
 ![System Block Diagram](https://github.com/archonza/BinanceSolution/blob/master/Wiki/Specification/SSS/SystemBlockDiagram.png)
 
 This system comprises of various components which works together to provide registered users with a broad range of trade tools with the goal of enhancing user trade experience and capabilities. Users will be able to register and log into the system via a web interface. User registration data will be send to the server, processed, and saved to a database. Necessary security measures should be in place to ensure user data safety. Once logged in, users should be able to explore the web interface and access a set of trade tools via a tools page. User tool input should be send to the server and processed. The server should interact with the Binance exchange (or any other exchange) and system database based on user 
-input. The server should send required data back to web interface for viewing. User should be able to log out if desired.
+input. The server should process and send required data back to web interface for viewing. User should be able to log out if desired.
 
 ### 1.3. Document overview
 ## 2. Referenced Documents
