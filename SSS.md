@@ -17,22 +17,22 @@ input. The server should process and send required data back to web interface fo
 ### 3.1. Required states and modes
 ### 3.2. System capability requirements
 ### 3.3. System capability
-#### 3.4. System external interfaces requirements
-##### 3.4.1. Binance Exchange Interface
+### 3.4. System external interfaces requirements
+#### 3.4.1. Binance Exchange Interface
 The web server will interact with the Binance Exchange using the Binance Exchange Interface.
 * This interface should provide the system with the capability to be able to request data sets from the Binance Exchange via its Public REST API.
 * This interface should provide the system with the capability to be able to send command messages to the Binance Exchange via its Public REST API.
-#### 3.5. Interface identification and diagrams
-##### 3.1.2.2.1. User Interface
+### 3.5. Interface identification and diagrams
+#### 3.1.2.2.1. User Interface
 Users will interact with the system via a user interface. The user interface will be a web application.
 * The user interface should have a home page.
 * People should be able to register from the home page.
 * People should be able to log in from the home page.
 * People should be able learn about what benefits the web application will give them once they've registered.
 * Registered users, once logged in, should be able to access the tools page from the home page.
-##### 3.1.2.2.2. Server Interface
+#### 3.1.2.2.2. Server Interface
 The web application will interact with the web server using via the server interface.
-##### 3.1.2.2.3. Database Interface
+#### 3.1.2.2.3. Database Interface
 The web server will interact with the database using the database interface.
 ### 3.2. Major Components
 #### 
