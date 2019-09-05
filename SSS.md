@@ -44,7 +44,12 @@ Users will interact with the system via a user interface. The user interface wil
     This tool should have the following features:
     * This tool should allows users to test strategies without creating actual trades.
     * This should have a quick link to for activating the strategy. Otherwise saving it for activation else where.
-    * This should have a fast forward feature. E.g. time-lapse of trade to test strategy quickly.
+    * This should have a fast forward feature. E.g. time-lapse of simulated exchange behavior to test strategy quickly.
+    * This should have a store feature to store strategy design still in progress.
+    * The store feature should allow you to name the strategy.
+  * Trade Tips
+    * This tool will gather data on all exchanges identifying patterns that might indicate ideal circumstances for initiating trades.
+    * This tool should tell users exactly how it works to ensure user trust.
 #### 3.5.2. Server Interface
 The web application will interact with the web server using via the server interface.
 #### 3.5.3. Database Interface
