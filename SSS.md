@@ -31,7 +31,15 @@ Users will interact with the system via a user interface. The user interface wil
 * People should be able to register from the home page.
 * People should be able to log in from the home page.
 * People should be able learn about what benefits the web application will give them once they've registered.
-* Registered users, once logged in, should be able to access the tools page from the home page.
+* Logged in users should be able to access the toolkit page from the home page.
+* Logged in users should be able to verify their connection to the Binance Exchange from the toolkit page. (Perhaps always show exchange connection status somewhere in the web app somewhere for logged in users)
+* Logged in users should be able to access tradetool from the toolkit page. (tradetool perhaps not such a good word)
+* The following tools will be available to users from the toolkit page:
+  * History - Simple view of buy/sell orders over time.
+  * Active - Information on any trade that is in a buy/sell state on the exchange.
+  * Passive - Users can view their passive trade information here. What they bought/sold, how much they bought/sold, how much they paid/price they sold it for, date of transaction, their current gain/loss percentage since their last transaction considering the current price. Perhaps a comparison between their gain/loss between a couple of other currencies apart from USDT, maybe eventually also their local currency gain/loss percentage.
+  * Active
+  * 
 #### 3.5.2. Server Interface
 The web application will interact with the web server using via the server interface.
 #### 3.5.3. Database Interface
