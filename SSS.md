@@ -40,7 +40,11 @@ Users will interact with the system via a user interface. The user interface wil
     * History - Simple view of buy/sell orders over time.
     * Active - Information on any trade that is in a buy/sell state on the exchange.
     * Passive - Users can view their passive trade information here. What they bought/sold, how much they bought/sold, how much they paid/price they sold it for, date of transaction, their current gain/loss percentage since their last transaction considering the current price. Perhaps a comparison between their gain/loss between a couple of other currencies apart from USDT, maybe eventually also their local currency gain/loss percentage.
-  * 
+  * Prototyping (Mock-up)
+    This tool should have the following features:
+    * This tool should allows users to test strategies without creating actual trades.
+    * This should have a quick link to for activating the strategy. Otherwise saving it for activation else where.
+    * This should have a fast forward feature. E.g. time-lapse of trade to test strategy quickly.
 #### 3.5.2. Server Interface
 The web application will interact with the web server using via the server interface.
 #### 3.5.3. Database Interface
