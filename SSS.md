@@ -50,6 +50,16 @@ Users will interact with the system via a user interface. The user interface wil
   * Trade Tips
     * This tool will gather data on all exchanges identifying patterns that might indicate ideal circumstances for initiating trades.
     * This tool should tell users exactly how it works to ensure user trust.
+    * This tool should actively track user's trades and warn/notify him of any patterns identified in particular to his/her active trades and as an additional, perhaps other trades.
+  * News Tool
+    * This tool should feed into accurate trusted news sources and provide users with live feeds.
+    * As an additional function this tool could try to judge whether news is positive or negative.
+    * As an additional function this tool could try to determine if the market is moving in a certain direction due to the news.
+    * As an additional function, elements in this tool can be incorporated into the trade strategy tool.
+  * Trade Strategy Development tool
+    The trade strategy development tool should...
+  * Trade Tool
+    The Trade tool should...
 #### 3.5.2. Server Interface
 The web application will interact with the web server using via the server interface.
 #### 3.5.3. Database Interface
