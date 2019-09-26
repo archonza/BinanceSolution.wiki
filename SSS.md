@@ -62,6 +62,15 @@ Users will interact with the system via a user interface. The user interface wil
     The Trade tool should...
 #### 3.5.2. Server Interface
 The web application will interact with the web server using via the server interface.
+We use a flavor of ASP's MVC architecture for defining this interface.
+The following class types exists:
+Controller class (server interface also lives on the server side)
+Domain Model (server)
+Input Model (server)
+View Model (server)
+View (in the form of a html page that represents the client)
+With the above information we can see that client communicates with the server via the Controller class using "requests". The server communicates with the client using this same controller class using "responses".
+User input data will be passed to the server via AJAX in the form of JSON objects. The input models usually indicates which data is parsed to the server from the client (web app). The input model is a representation of the input produced from the user via the website. Input data received by the server from the client is then processed by the server and a response is send to the client. The view model is a representation of what is displayed to the user. In our case it is more elements that controls how something is displayed to the user. If we want some element on the client side to be displayed dependent on some attribute, this attribute would typically be inside a view model. Not all elements that can be seen forms part of the view model, only those elements which might change because of some action that is performed or some state that has changed. The domain model represents all elements about a subject/domain, this might be attributes from both the intput- and view models and some additional attributes. Perhaps also some functions required to process data relating to the domain.
 #### 3.5.3. Database Interface
 The web server will interact with the database using the database interface.
 ### 3.6. System internal data requirements
