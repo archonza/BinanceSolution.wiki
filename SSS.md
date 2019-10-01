@@ -65,11 +65,12 @@ Clients will interact with the server via the server interface.
 The server interface could be envisaged as follows: It is the C# function on the server side that is located in the controller that is called in response to some change that occurred on client side.
 * Communication between the server and client should be performed using AJAX which allows for asynchronous data communication (without interfering with the display and behavior of the existing pages). 
 * Data should be transmitted between the client and the server in JSON format.
-* The InputModel classes defines what data can be send from the server to the client. Each page that wants to send data to the server should define a InputModel and list as its properties the data that can be send to the server.
+* The InputModel classes defines what data can be send from the server to the client. For each page that is created that wants to send data to the server should define a InputModel class on the server side and list as its properties the data that can be send to the server.
 * The process of transmitting data from the client to the server is as follows:
-  Client creates an InputModel object and stores data it wants to send to the server in the InputModel object. Client then
-  converts this InputModel object to JSON format and sends the data to the server. Server automatically translates the 
-  data received to InputModel object and processes the data accordingly.
+  Client imports the InputModel class definition. Client creates an InputModel object and stores data it wants to send to 
+  the server in the InputModel object. Client converts the InputModel object it created to JSON format and sends the data 
+  to the server. Server automatically translates the data received, to a InputModel object type and processes the data 
+   accordingly.
 
 The web application will interact with the web server using via the server interface.
 We use a flavor of ASP's MVC architecture for defining this interface.
